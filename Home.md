@@ -1,4 +1,8 @@
-## Contributions Welcome!
+## Free to use
+
+GuideBlocks are free for you to use, just be aware they are a community resource and are provided as-is, if something is not working or not exactly what you want for you consider submit fixes or enhancements.
+
+## Contributions Welcome
 
 You are welcome to use any of these GuideBlocks or Contribute. For more information check the [README](https://github.com/GuideBlocks-org/iOS-GuideBlocks/blob/main/README.md)
 
@@ -21,6 +25,7 @@ Here are some of the reasons:
   * ownership or licence issues
   * you're image, video are wrong. They CAN be empty, just not wrong.
   * missing Extensibility JSON
+* significant departure from the original GuideBlock's intent (it may be better you just copy it and make a new GuideBlock from it - ensure you credit authors in your new GuideBlock)
 * merge conflicts
 * you new GuideBlock MUST have a unique directory name in the repo under the GuideBlocks directory.
 * everything you need must be self-contained below that directory and any dependencies must be resolvable 
