@@ -1,0 +1,1 @@
+When accessing the payload via `contextualContainer.guidePayload` you can use this [help doc for reference](https://docs.contextu.al/sdks/ios/reference/guideblocks/ctxbaseguidecontroller/guidepayload/overview/)
