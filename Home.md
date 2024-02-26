@@ -11,9 +11,10 @@ To contribute or fix/improve a GuideBlock, here is the process:
 1. Fork from main
 2. Commit and make a PR for your changes to "develop" branch. 
 3. Commit and make a PR for the invocation of your GuideBlock in the [Android sample app](https://github.com/contextu-al/FavDish) or the [iOS sample app](https://github.com/contextu-al/AirBnB-iOS/)
-4. We will build and QA
-5. If it passes, your GuideBlock will be merged to "main"
-6. If it fails, we may fix it or make a ticket [here.](https://github.com/GuideBlocks-org/iOS-GuideBlocks/issues)
+4. When we merge, it will trigger a build
+5. We will QA
+6. If it passes, your GuideBlock will be merged to "main"
+7. If it fails, we may fix it or make a ticket [here.](https://github.com/GuideBlocks-org/iOS-GuideBlocks/issues)
 
 
 ## QA rejection
