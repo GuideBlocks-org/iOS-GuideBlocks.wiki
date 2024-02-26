@@ -22,14 +22,14 @@ To contribute or fix/improve a GuideBlock, here is the process:
 Here are some of the reasons:
 
 * Guideblock.yaml or README.md are incorrect or missing important info
-  * you didn't credit the original author of any dependency
-  * ownership or licence issues
-  * you're image, video are wrong. They CAN be empty, just not wrong.
-  * missing Extensibility JSON
-* significant departure from the original GuideBlock's intent (it may be better you just copy it and make a new GuideBlock from it - ensure you credit authors in your new GuideBlock)
-* merge conflicts
-* you new GuideBlock MUST have a unique directory name in the repo under the GuideBlocks directory.
-* everything you need must be self-contained below that directory and any dependencies must be resolvable 
+  * You didn't credit the original author of any dependency
+  * Ownership or licence issues
+  * Your image or video are wrong. They CAN be empty, just not wrong
+  * Missing Extensibility JSON
+* Significant departure from the original GuideBlock's intent (it may be better you just copy it and make a new GuideBlock from it - ensure you credit authors in your new GuideBlock)
+* Merge conflicts
+* Your new GuideBlock MUST have a unique directory name in the repo under the GuideBlocks directory.
+* Everything you need must be self-contained below that directory and any dependencies must be resolvable 
 * Functionality, crashes etc
 
 ## Minor QA Fails
